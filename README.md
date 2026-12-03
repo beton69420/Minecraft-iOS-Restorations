@@ -1,4 +1,16 @@
 # Minecraft-iOS-Restorations
 restore legacy Minecraft Pocket Edition (0.10.0 [2014] - 1.19 [2022]) + Minecraft Story Mode S1 and S2
+
 this is a standalone repo and stuff exclusively for Minecraft on iOS and i only do versions that are 64 bit since converting armv7 to arm64 is a massive hassle
+
 i use GPT-6.1 Sol and GPT-6.2 Sol to do these projects
+
+projects accomplished : 
+
+- MCSM S1
+- MCPE 1.16
+
+next goal :
+
+- MCSM S2
+- MCPE 1.0
