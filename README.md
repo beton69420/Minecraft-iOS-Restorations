@@ -3,7 +3,7 @@ restore legacy Minecraft Pocket Edition (0.10.0 [2014] - 1.19 [2022]) + Minecraf
 
 this is a standalone repo and stuff exclusively for Minecraft on iOS and i only do versions that are 64 bit since converting armv7 to arm64 is a massive hassle
 
-i use GPT-6.1 Sol and GPT-6.2 Sol to do these projects
+i use GPT-6.1 Sol and GPT-6.2 Sol to do these projects, they only RESTORE, not adding any custom AI-generated stuff, if you don't like it, that's totally fine
 
 projects accomplished : 
 
