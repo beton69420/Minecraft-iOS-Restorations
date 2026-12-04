@@ -14,3 +14,5 @@ next goal :
 
 - MCSM S2
 - MCPE 1.0
+
+my legacy ios stuff : https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations
