@@ -14,6 +14,6 @@ projects accomplished :
 next goal :
 
 - MCPE 1.0
-- MCPE Lite 0.2.1 alpha
+- MCPE Lite 0.2.1 alpha (a special one, attempting to convert armv7 to arm64)
 
 my legacy ios stuff : https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations
