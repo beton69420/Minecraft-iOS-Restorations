@@ -10,10 +10,10 @@ projects accomplished :
 - MCSM S1
 - MCPE 1.16
 - MCSM S2
+- MCPE Lite 0.2.1 alpha (MASSIVE, armv7 to arm64 with NO JIT NEEDED! No StikDebug or HyperHLE needed)
 
-next goal :
+ next goal :
 
 - MCPE 1.0
-- MCPE Lite 0.2.1 alpha (a special one, attempting to convert armv7 to arm64)
 
 my legacy ios stuff : https://github.com/beton69420/beton69420-s-cool-legacy-ios-creations
