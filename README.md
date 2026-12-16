@@ -10,7 +10,7 @@ projects accomplished :
 - MCSM S1
 - MCPE 1.16
 - MCSM S2
-- MCPE Lite 0.2.1 alpha (MASSIVE, armv7 to arm64 with NO JIT NEEDED! No StikDebug or HyperHLE needed)
+- MCPE Lite 0.2.1 alpha
 - MCPE 1.0.0
 
  next goal :
