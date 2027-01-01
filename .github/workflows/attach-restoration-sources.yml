@@ -1,0 +1,36 @@
+name: Attach verified restoration sources
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/attach-restoration-sources.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'beton69420/Minecraft-iOS-Restorations' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify and attach source ZIPs without replacing existing assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init --quiet source-archives
+          cd source-archives
+          git fetch --no-tags --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout FETCH_HEAD -- Sources
+          cd Sources
+          upload_source() {
+            local tag="$1" file="$2" digest="$3"
+            echo "$digest  $file" | sha256sum --check -
+            unzip -tq "$file"
+            if gh release view "$tag" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -Fxq "$file"; then
+              echo "Already present: $file"
+              return
+            fi
+            gh release upload "$tag" "$file" -R "$GITHUB_REPOSITORY"
+          }
+          upload_source 'mcpe-1.0.0' 'MCPE-1.0.0-Restoration-Source.zip' 'c27ce0920f520cbfd8e4a615b0ef2a5266d97b7b38ec9a2c21c8004fe09e7d8b'
