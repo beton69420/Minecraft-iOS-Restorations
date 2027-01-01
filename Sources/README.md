@@ -5,6 +5,7 @@ Choose a version to see the existing IPA or use the ZIP link to download the res
 | Release | Restoration source | Build notes |
 | --- | --- | --- |
 | [Minecraft PE 1.0.0](https://github.com/beton69420/Minecraft-iOS-Restorations/releases/tag/mcpe-1.0.0) | [Download ZIP](https://github.com/beton69420/Minecraft-iOS-Restorations/raw/refs/heads/main/Sources/Source-MCPE-1.0.0.zip) | Compatibility scripts for 1.0.0.18. |
+| [Minecraft Ultra 1.16.221](https://github.com/beton69420/Minecraft-iOS-Restorations/releases/tag/mcpe-1.16.221) | [Download ZIP](https://github.com/beton69420/Minecraft-iOS-Restorations/raw/refs/heads/main/Sources/Source-Minecraft-Ultra-1.16.221-Partial.zip) | Partial recovery of the public SignIn Diagnostics build. Includes reconstructed patches and tests. Cannot rebuild the full IPA. |
 | [Minecraft PE Lite 0.2.1 alpha](https://github.com/beton69420/Minecraft-iOS-Restorations/releases/tag/mcpe-lite-v0.2.1) | [Download ZIP](https://github.com/beton69420/Minecraft-iOS-Restorations/raw/refs/heads/main/Sources/Source-MCPE-Lite-0.2.1-Controls.zip) | Build 3 controls code before the final name and bundle ID change. |
 
 ## Verifying a download
